@@ -1,0 +1,6 @@
+{
+  "name": "DocDraftKit",
+  "description": "Free Indian Bio-Data Maker, Application Letter & Fresher Resume PDF Builder 2027. 100% client-side A4 PDF generation with zero login and zero uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
